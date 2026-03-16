@@ -1,0 +1,1 @@
+# pdv-lontec-atualizacao-auto
